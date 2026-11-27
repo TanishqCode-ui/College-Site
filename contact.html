@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact | Greenfield Institute</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<nav><a class="logo" href="index.html">🎓 Greenfield Institute</a><button id="menu" aria-label="Open menu">☰</button>
+<div class="links"><a href="index.html">Home</a><a href="about.html">About</a><a href="courses.html">Courses</a><a href="campus.html">Campus Life</a><a class="active" href="contact.html">Contact</a></div></nav>
+<div class="hero"><h1>Contact Us</h1><p>Demo enquiry form.</p></div>
+<main>
+<h2>Enquiry Form</h2>
+<form id="enquiry">
+<input placeholder="Full name" aria-label="Full name" required>
+<input type="email" placeholder="Email" aria-label="Email" required>
+<select aria-label="Course" required><option value="">Select a course</option><option>Computer Science</option><option>Information Technology</option><option>Electronics</option><option>BCA</option><option>MCA</option><option>BBA</option></select>
+<textarea rows="5" placeholder="Your question" aria-label="Your question" required></textarea>
+<button class="btn">Submit</button>
+<p id="msg" aria-live="polite"></p>
+</form>
+<h2>Frequently Asked Questions</h2>
+<div class="grid">
+<div class="card"><h3>Is this a real college?</h3><p>No. It is a demonstration website.</p></div>
+<div class="card"><h3>Does the form send data?</h3><p>No. A real form needs server-side code or a form service.</p></div>
+<div class="card"><h3>Where is this hosted?</h3><p>It is designed to be served by Apache on Amazon EC2.</p></div>
+</div>
+</main>
+<footer>Greenfield Institute is fictional. Student project by [Your Name].</footer>
+<script src="script.js"></script>
+</body></html>
